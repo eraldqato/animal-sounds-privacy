@@ -4,7 +4,7 @@ title: Privacy Policy – Animal Sounds
 
 # Privacy Policy – Animal Sounds
 
-*Last updated: 9 December 2026*
+*Last updated: 30 December 2026*
 
 Animal Sounds ("the app", listed on Google Play as "Farm animals sounds", package `com.eqdev.animalfarm`) is published by Erald Qato, an individual developer based in Italy ("I", "me"). The app is a game for young children. This policy explains what data is processed when the app is used.
 
@@ -37,7 +37,7 @@ The app does not access location, contacts, camera, microphone, photos or files.
 
 ## Children
 
-The app is designed for children and families. It does not collect personal information from children, does not let them communicate with anyone and does not show them advertising. Purchases and the link to this page are placed behind a question meant for an adult.
+The app is designed for children and families. It does not collect personal information from children, does not let them communicate with anyone and does not show them advertising. Purchases, the link to this page and the "More games" button, which opens the store page of my other apps for children, are placed behind a question meant for an adult.
 
 ## Your rights
 
@@ -51,7 +51,7 @@ If this policy changes, the new version will be published on this page with an u
 
 # Informativa sulla privacy – Versi degli animali
 
-*Ultimo aggiornamento: 9 dicembre 2026*
+*Ultimo aggiornamento: 30 dicembre 2026*
 
 Versi degli animali ("l'app", presente su Google Play come "Farm animals sounds", pacchetto `com.eqdev.animalfarm`) è pubblicata da Erald Qato, sviluppatore individuale con sede in Italia. L'app è un gioco per bambini piccoli. Questa informativa spiega quali dati vengono trattati quando si usa l'app.
 
@@ -84,7 +84,7 @@ L'app non accede a posizione, contatti, fotocamera, microfono, foto o file.
 
 ## Minori
 
-L'app è pensata per bambini e famiglie. Non raccoglie informazioni personali dai bambini, non permette loro di comunicare con nessuno e non mostra loro pubblicità. Gli acquisti e il link a questa pagina sono protetti da una domanda pensata per un adulto.
+L'app è pensata per bambini e famiglie. Non raccoglie informazioni personali dai bambini, non permette loro di comunicare con nessuno e non mostra loro pubblicità. Gli acquisti, il link a questa pagina e il tasto "Altri giochi", che apre la scheda nello store delle mie altre app per bambini, sono protetti da una domanda pensata per un adulto.
 
 ## I tuoi diritti
 
